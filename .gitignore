@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+node_modules._del
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Mac system files
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Env files
+.env
+.env.local
+
+# Optional lockfile junk
+package-lock*.json
+yarn.lock
